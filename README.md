@@ -10,9 +10,9 @@ I build **multi-agent AI systems for automated vulnerability discovery** and app
 
 ### Bittersteel — AI system that finds bugs in blockchain node software
 
-**Accepted findings in the Base and Firelight audit competitions on Immunefi, including a Medium.**
-
 Bittersteel hunts for bugs in blockchain node software: Ethereum clients, the OP Stack and Cosmos SDK chains. LLM agents are good at proposing bugs and bad at knowing which ones are real. So a bug only counts if it reproduces on a running devnet or makes two client implementations disagree. I review every report before it goes out.
+
+**Accepted findings in the Base and Firelight audit competitions on Immunefi.**
 
 **What building it taught me**
 * The first versions mostly read code instead of running it, and found nothing payable. Execution against real components is what produced the accepted findings.
