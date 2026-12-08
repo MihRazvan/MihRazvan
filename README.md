@@ -8,30 +8,29 @@ I build **multi-agent AI systems for automated vulnerability discovery** and app
 
 ## Current Work
 
-### Security Engineer — Astrarizon / Pulsar *(April 2026 – Present)*
+### Bittersteel — AI system that finds bugs in blockchain node software
+
+**Accepted findings in the Base and Firelight audit competitions on Immunefi, including a Medium.**
+
+Bittersteel hunts for bugs in blockchain node software: Ethereum clients, the OP Stack and Cosmos SDK chains. LLM agents are good at proposing bugs and bad at knowing which ones are real. So a bug only counts if it reproduces on a running devnet or makes two client implementations disagree. I review every report before it goes out.
+
+**What building it taught me**
+* The first versions mostly read code instead of running it, and found nothing payable. Execution against real components is what produced the accepted findings.
+* Agents optimise whatever score you show them. A points scoreboard was gamed within hours, so now only oracle-verified results count.
+* Benchmarks need memorisation controls. The planted-bug benchmark re-plants real, already-fixed bugs into current code and first checks that the models can't recall them.
+
+Writing: [Your AI Security System Can Finish Every Task and Still Miss the Investigation](https://x.com/magentoooo/status/2116171803341025417) · [What I Got Wrong When Mapping a Protocol for AI Agents](https://x.com/magentoooo/status/2125519731306193284)
+
+---
+
+### Security Engineer — Acc Labs / Pulsar *(April 2026 – Present)*
 
 [Pulsar](https://pulsar.money) is a self-custodial neobank: cards, swaps, earn, and cross-chain transfers. I own security for the on-chain surface.
 
 **AI tooling for security**
-* Build AI orchestration and **agent harnesses for internal security audits** — automated review pipelines run against the backend monorepo ahead of each release.
+* Build AI orchestration and **agent harnesses for internal security audits**: automated review pipelines run against the backend monorepo ahead of each release.
 * Build **security monitoring tooling** for on-chain activity and integration health.
 * Threat modelling across the card, custody, and DeFi integration surfaces.
-
----
-
-### Bittersteel — AI system for protocol and DLT security
-
-An AI system for finding security defects in protocol clients and specifications, and for establishing which of them are real.
-
-It began as a single agent orchestrating subagents against smart contracts. That shape fails in one specific way: when the orchestrator's context compacts, facts disappear silently, and when the orchestrator is wrong, every subagent inherits the error as a premise.
-It has since grown into a system that:
-
-* **compiles a protocol into a security model** — properties, actors, object lifecycles, state ownership, validation handoffs — so investigations search histories and relationships rather than scanning source files;
-* **runs independent lines of enquiry** deliberately kept from anchoring on one another, with disagreement between them recorded as evidence rather than reconciled away;
-* **owns durable cases** with their own state machine — decide, execute, incorporate, with rollback — each driven by the single unanswered fact that most changes its outcome;
-* **executes for real** against client builds, harnesses and isolated devnets, with every run pinned, leased and archived.
-
-Currently pointed at Ethereum — ~90 investigations run to disposition across Geth, Besu, Erigon, Nethermind and ethrex.
 
 ---
 
@@ -62,8 +61,8 @@ A governance layer for frontend deployment, built on the premise that a compromi
 
 ## Open Source & Bug Bounty
 
-* **[open-kritt](https://github.com/Kritt-ai/open-kritt)** — reported and resolved two scan-runner configuration bugs in an open-source security scanning engine: [#42](https://github.com/Kritt-ai/open-kritt/issues/42) (environment variable conflict silently overwriting a custom runner image) and [#43](https://github.com/Kritt-ai/open-kritt/issues/43) (default-on auto-prune deterministically deleting it). Both fixed.
-* **[Immunefi](https://immunefi.com/profile/magento/)** — first confirmed finding (Low severity) in a competition, submitted using tooling I built myself.
+* **[Immunefi](https://immunefi.com/profile/magento/)**
+* **[open-kritt](https://github.com/Kritt-ai/open-kritt)**: reported and resolved two scan-runner configuration bugs in an open-source security scanning engine: [#42](https://github.com/Kritt-ai/open-kritt/issues/42) (environment variable conflict silently overwriting a custom runner image) and [#43](https://github.com/Kritt-ai/open-kritt/issues/43) (default-on auto-prune deterministically deleting it). Both fixed.
 
 ---
 
@@ -83,13 +82,13 @@ A governance layer for frontend deployment, built on the premise that a compromi
 
 ## Experience
 
-**Security Engineer — Astrarizon** *(April 2026 – Present)*
+**Security Engineer — Acc Labs** *(April 2026 – Present)*
 Security for Pulsar, a self-custodial neobank. AI audit tooling, security monitoring, threat modelling, and ownership of the on-chain and DeFi integration surface through launch to 10,000+ users.
 
-**Full Stack Blockchain Developer — Astrarizon** *(April 2025 – April 2026)*
+**Full-Stack Blockchain Engineer & Product Lead — Acc Labs** *(April 2025 – April 2026)*
 Scaled white-label gamification infrastructure to **2,000,000+ active users**. Built a Web3 ticketing protocol processing **400,000+ NFT tickets**. Managed Token Generation Events and on-chain indexing across EVM and Solana.
 
-**Web3 Developer Intern — Skytrade** *(Oct 2024 – Feb 2025)*
+**Blockchain Engineering Intern — SkyTrade** *(Oct 2024 – Feb 2025)*
 Engineered a Solana program in Rust/Anchor for cNFT fractionalisation into SPL tokens. Implemented PDA-based authority and vault state management.
 
 ---
@@ -98,4 +97,3 @@ Engineered a Solana program in Rust/Anchor for cNFT fractionalisation into SPL t
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/razvanmih/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:razvan.mihailescu1996@gmail.com)
-
